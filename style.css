@@ -1,0 +1,140 @@
+     body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f0f0f;
+            color: white;
+            text-align: center;
+        }
+
+        .home {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .home img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #ff69b4;
+        }
+
+        h1 {
+            margin: 10px 0;
+        }
+
+        h3 {
+            color: #ff69b4;
+            margin-bottom: 10px;
+        }
+
+        p {
+            max-width: 500px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        section {
+            padding: 60px 20px;
+            border-top: 1px solid #222;
+            text-align: left;
+            max-width: 600px;
+            margin: auto;
+        }
+        li p {
+    margin-top: 6px;
+    opacity: 0.85;
+}
+
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: #111;
+            padding: 12px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            border-top: 1px solid #222;
+        }
+
+        .btn {
+            background: #ff69b4;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+
+        /* Add to your existing CSS */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #0f0f0f);
+  color: #eee;
+}
+
+.home {
+  background: rgba(255, 105, 180, 0.1);
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.15);
+  margin: 40px auto;
+  max-width: 500px;
+}
+
+section {
+  background: #1a1a2e;
+  margin: 40px auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  max-width: 600px;
+  box-shadow: 0 8px 24px rgba(255, 105, 180, 0.1);
+}
+
+.btn {
+  background: linear-gradient(45deg, #ff69b4, #ff85c1);
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.4);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(45deg, #ff85c1, #ff69b4);
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.6);
+}
+
+
+@media (max-width:480px){
+    
+}
